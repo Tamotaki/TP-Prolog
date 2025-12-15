@@ -2,4 +2,4 @@
 % Permet dinterroger avec les faits et règles chargés.
 
 :- consult('Faits.pl').
-:- consult('Règles.pl').
+:- consult('Regles.pl').
